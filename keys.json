@@ -1,1 +1,14 @@
-
+{
+  "license_keys": [
+    { "key": "KEY-01-30D-X72", "duration": 30, "is_active": true, "type": "Premium" },
+    { "key": "KEY-02-30D-P99", "duration": 30, "is_active": true, "type": "Premium" },
+    { "key": "KEY-03-60D-L12", "duration": 60, "is_active": true, "type": "VIP" },
+    { "key": "KEY-04-90D-K55", "duration": 90, "is_active": true, "type": "Ultra" },
+    { "key": "KEY-05-30D-M44", "duration": 30, "is_active": false, "type": "Premium" },
+    { "key": "KEY-06-01D-S22", "duration": 1,  "is_active": true, "type": "Trial" },
+    { "key": "KEY-07-30D-B11", "duration": 30, "is_active": true, "type": "Premium" },
+    { "key": "KEY-08-30D-N33", "duration": 30, "is_active": true, "type": "Premium" },
+    { "key": "KEY-09-30D-T66", "duration": 30, "is_active": true, "type": "Premium" },
+    { "key": "KEY-10-365D-Z00", "duration": 365, "is_active": true, "type": "Lifetime" }
+  ]
+}
